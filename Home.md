@@ -1,0 +1,1 @@
+![](https://github.com/AuroreT/POO/blob/master/Diagrammedeclasses.png)
